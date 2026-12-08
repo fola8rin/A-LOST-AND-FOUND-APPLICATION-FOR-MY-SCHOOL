@@ -1,0 +1,79 @@
+
+body{
+    background-color: rgb(110, 35, 35);
+}
+input{
+    width:80%;
+    padding: 12px;
+    border: 2px solid #dbeafe;
+    border-radius: 8px;
+    font-size: 16px;
+   outline: none;
+}
+
+
+
+#logincontent{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+
+
+button{
+    padding: 12px 20px;
+    margin: 8px;
+    border-radius: 8px;
+    background-color: crimson;
+    color:white;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+    border: none;
+}
+
+
+butto:hover{
+    background-color: #1d4ed8;
+    transform: scale(1.05);
+}
+
+
+h2,p, h1{
+    margin-left: 10px;
+
+}
+
+
+
+#lostitem{
+    display: none;
+}
+
+
+#founditem{
+    display: none;
+}
+
+
+#maincontent{
+    display: none;
+}
+
+
+
+
+#matno{
+    width :40%
+}
+
+
+#password{
+    width: 40%;
+}
+
+.dashboardContainer{
+    text-align: center;
+}

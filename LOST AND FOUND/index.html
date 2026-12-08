@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>CONFLUENCE UNIVERSITY OF SCIENCE AND TECHNOLOGY LOST AND FOUND</title>
+</head>
+<body>
+  
+
+
+  <div id="logincontent">
+    <h1>LOGIN</h1>
+    <p>Login your Matric Number and Student Password</p>
+    <p>MATRIC NUMBER</p>
+    <input id="matno" type="text" placeholder="Enter your matric number..." style="margin-bottom: 10px;"><br><br>
+
+    <input id="password" type="password" placeholder="password..."><br> 
+    <button id="SUBMIT">NEXT</button>
+
+  </div>
+
+<!--Dashboard-->
+<div class="dashboardContainer">
+  <div id="maincontent">
+    <h1>CONFLUENCE UNIVERSITY OF SCIENCE AND TECHNOLOGY LOST AND FOUND</h1>
+    <button id="lostanitem">LOST AN ITEM</button>
+    <button id="foundanitem">FOUND AN ITEM</button>
+
+   </div>
+   <div id="lostitem">
+     <h2>LOST AN ITEM?</h2>
+    <p>NOTE: You will be expected to give evidence that you own any of the missing item when you contact the Finder!. </p>
+    
+     <h2>Choose a  category</h2>
+     <button id="idcard">ID CARD</button>
+     <button id="powerbankitm">Powerbank</button>
+     <button id="mobilephone">Phone</button>
+     <button id="lecturesnotes">Lecture Notes</button>
+     <button id="othersandothers">Others</button>
+   </div>
+
+     <div id="founditem">
+         <h2>FOUND AN ITEM?</h2>
+       <p>Contact</p>
+         <input id="contactof"type="text" placeholder="CONTACT"><br>
+       
+      <p>ITEM NAME</p>
+    <select  id="itemName">
+      <option value="idcard">IDCARD</option>
+        <option value="Powerbank">POWERBANK</option>
+        <option value="phone">PHONE</option>
+        <option value="lecturenotes">LECTURE NOTES</option>
+          <option value="others">OTHERS</option>
+    </select><br><br>
+    <input id="description" type="text" placeholder="DESCRIPTION"><br>
+    <p>Upload image</p>
+    <input  id="image" type="file" accept="image/*">
+    <p>Location of Recovery</p>
+    <input id="loactionofdiscovery" type="text" placeholder="Location of Recovery"><br>
+    <p>An ID CARD?</p>
+    <input  id="matricno" type="text" placeholder="MATRIC NO">
+     <input  id="NAMEof" type="text" placeholder="NAME ON IDCARD"><br>
+     
+
+    
+
+    <button id="additem">ADD</button>
+     </div>
+</div>
+   
+
+
+
+     <div id="elemntDisplays">
+      <label id="para"></label>
+      
+     </div>
+   
+
+<script src="index.js" defer></script>
+     
+
+</body>
+</html>
